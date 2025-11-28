@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Packages - Ultra Premium Website">
+<title>Packages - Ultra Premium</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="assets/favicon.ico">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+<nav class="navbar">
+<div class="logo">Ultra Premium</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<button id="mode-toggle">🌙</button>
+</nav>
+</header>
+<section class="packages">
+<h1>Our Packages</h1>
+<div class="package-grid">
+<div class="package-card" onclick="openModal('Basic Package')">
+<h2>Basic Package</h2>
+<p>Starter features for small projects.</p>
+</div>
+<div class="package-card" onclick="openModal('Premium Package')">
+<h2>Premium Package</h2>
+<p>Advanced features for growing businesses.</p>
+</div>
+<div class="package-card" onclick="openModal('Ultra Package')">
+<h2>Ultra Package</h2>
+<p>All features for ultimate experience.</p>
+</div>
+</div>
+<div id="modal" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal()">&times;</span>
+<h2 id="modal-title"></h2>
+<p>Details about the selected package will appear here.</p>
+</div>
+</div>
+</section>
+</body>
+</html>
